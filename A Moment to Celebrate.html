@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Moment to Celebrate</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap');
+:root{--ink:#302c29;--gold:#f9c900;--warm:#fffdf8;--muted:#877e73}*{box-sizing:border-box}body{margin:0;background:#f4eee5;color:var(--ink);font-family:'Gowun Dodum','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}.shell{max-width:1180px;margin:0 auto;padding:32px 22px 52px}.top{text-align:center;margin-bottom:24px}.eyebrow{color:#aa7c21;font-size:13px;letter-spacing:.16em;font-weight:bold}.top h1{font-size:clamp(27px,4vw,42px);margin:9px 0}.top p{margin:0;color:#766f67}.layout{display:grid;grid-template-columns:minmax(300px,410px) minmax(340px,1fr);gap:28px;align-items:start}.panel{background:#fff;border:1px solid #e8dfd2;border-radius:22px;padding:24px;box-shadow:0 12px 34px #54412512}.panel h2{font-size:19px;margin:0 0 18px}.field{margin:0 0 15px}.field label{display:block;font-size:13px;font-weight:bold;color:#5c554d;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid #e2dbd0;border-radius:11px;padding:11px 12px;background:#fffdf9;font:inherit;color:var(--ink);outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#dfb33d;box-shadow:0 0 0 3px #f7e8b6}.field textarea{min-height:95px;resize:vertical;line-height:1.6}.hint{font-size:12px;color:#958b7e;margin-top:5px}.reflect{background:#faf6ed;border-radius:14px;padding:15px;margin:2px 0 17px}.reflect h3{font-size:14px;margin:0 0 11px}.reflect label{display:block;font-size:12px;color:#6f6558;margin:8px 0 4px}.reflect select{border:1px solid #e5dac7;border-radius:9px;padding:8px;width:100%;font:inherit;background:white}.actions{display:flex;gap:10px}.btn{border:0;border-radius:12px;padding:13px 15px;font:inherit;font-weight:bold;cursor:pointer}.primary{background:#d59d26;color:white;flex:1}.secondary{background:#f2eee7;color:#5d554a}.preview-wrap{position:sticky;top:20px}.preview-title{display:flex;justify-content:space-between;align-items:center;margin:0 4px 11px;font-size:13px;color:#796f63}.certificate{display:block;width:100%;max-width:580px;height:auto;margin:auto;background:#fffefa;box-shadow:0 16px 42px #39291626}.preview-wrap{width:100%;max-width:580px;justify-self:center}.export-note{text-align:center;color:#978c7c;font-size:12px;margin:11px 0 0}
+@media(max-width:780px){.shell{padding:23px 14px}.layout{grid-template-columns:1fr;gap:22px}.preview-wrap{position:static;grid-row:1}.panel{padding:19px}.certificate{width:min(100%,480px)}.preview-title{max-width:480px;margin:0 auto 10px}}
+@media print{body{background:white}.shell{padding:0}.top,.panel,.preview-title,.export-note{display:none!important}.layout{display:block}.preview-wrap{position:static}.certificate{box-shadow:none;width:100vw;height:141.4vw;max-height:none}}
+.layout>*{min-width:0}.reflect select{max-width:100%}.cert-content{overflow-wrap:anywhere}.top p{word-break:keep-all}.reflect select{min-width:0;text-overflow:ellipsis}.reflect h3{font-size:16px}.reflect label{font-size:14px}.reflect{min-width:0;overflow:hidden}</style></head>
+<body><main class="shell">
+<header class="top"><div class="eyebrow">A MOMENT TO CELEBRATE</div><h1>나에게 주는 상</h1><p>지난 63년의 나를 떠올리고, 잘해 온 나에게 특별한 상을 수여해요.</p></header>
+<div class="layout"><section class="panel">
+<div class="field"><label for="student">내 이름</label><input id="student" maxlength="16"></div>
+<div class="field"><label for="award">상 이름</label><input id="award" maxlength="22"></div>
+<div class="field"><label for="message">상장 내용</label><textarea id="message"></textarea></div>
+<div class="reflect"><h3>63년의 나를 돌아보며</h3>
+<label for="memory">상을 수여하는 이유</label><select id="memory"><option value="">선택 안 함</option><option>지난 63년간 묵묵히 자신의 길을 걸어온 나에게 이 상을 수여합니다.</option><option>낯선 길 앞에서도 용기 있게 첫걸음을 내디딘 나에게 이 상을 수여합니다.</option><option>힘겨운 날에도 다시 일어나 한 걸음씩 나아간 나에게 이 상을 수여합니다.</option><option>소중한 사람들의 곁을 따뜻하게 지켜 온 나에게 이 상을 수여합니다.</option><option>평범한 하루 속에서도 기쁨을 찾아 주변에 나눈 나에게 이 상을 수여합니다.</option><option>나만의 속도로 배우고 도전해 온 나에게 이 상을 수여합니다.</option></select>
+<label for="thanks">축하와 응원의 말</label><select id="thanks"><option value="">선택 안 함</option><option>앞으로의 날들도 나답게 살아가기를 응원합니다.</option><option>이제는 나 자신에게도 더 많은 다정함을 건네길 바랍니다.</option><option>오래 품어 온 꿈을 하나씩 이루어 가길 바랍니다.</option><option>좋아하는 일을 마음껏 누리는 시간이 많아지길 바랍니다.</option><option>사랑하는 사람들과 함께 웃는 날이 오래도록 이어지길 바랍니다.</option><option>걸어온 길을 자랑스럽게 돌아보며 새로운 시작을 축하합니다.</option></select>
+</div>
+<div class="field"><label for="to">이 상을 누구에게서 받고 싶나요?</label><input id="to" maxlength="36"></div>
+<div class="actions"><button class="btn primary" id="save">상장 이미지 저장</button><button class="btn secondary" id="reset">다시 쓰기</button></div></section>
+<section class="preview-wrap"><div class="preview-title"><span>상장 미리보기</span><span>작성 내용이 바로 반영돼요</span></div><canvas class="certificate" id="certificate" width="1240" height="1754" role="img"></canvas><div class="export-note">세로형 PNG 이미지로 저장됩니다.</div></section></div></main>
+<script>
+const $=id=>document.getElementById(id);const fields=['student','award','message','to'];
+fields.forEach(id=>$(id).addEventListener('input',update));
+const inserted={};
+for(const id of ['memory','thanks']){
+  $(id).addEventListener('change',()=>{
+    const value=$(id).value;
+    const line=value;
+    const content=$('message').value.split('\n');
+    const index=content.indexOf(inserted[id]);
+    if(index>=0)content.splice(index,1);
+    if(line){
+      const end=content.indexOf(inserted.thanks);
+      content.splice(id==='memory'&&end>=0?end:content.length,0,line);
+    }
+    inserted[id]=line||undefined;
+    $('message').value=content.join('\n').trim();
+    update();
+  });
+}
+const today=new Date();
+const sheet=$('certificate'),ctx=sheet.getContext('2d');
+const sans='"Gowun Dodum","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+function star(x,y,size){
+  ctx.beginPath();
+  for(const [u,v] of [[50,0],[61,35],[98,38],[70,61],[79,99],[50,77],[20,99],[29,61],[2,38],[39,35]])ctx.lineTo(x+(u-50)*size/100,y+(v-50)*size/100);
+  ctx.closePath();ctx.fill();
+}
+function medal(){
+  ctx.save();ctx.translate(280,1450);
+  const ribbon=ctx.createLinearGradient(-74,0,74,0);
+  ribbon.addColorStop(0,'#168bd3');ribbon.addColorStop(.5,'#33b8eb');ribbon.addColorStop(1,'#0871ba');
+  ctx.fillStyle=ribbon;ctx.beginPath();
+  for(const p of [[-61,40],[61,40],[73,146],[26,125],[0,146],[-26,125],[-73,146]])ctx.lineTo(...p);
+  ctx.closePath();ctx.fill();
+  function disk(x,y,r,c){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fill()}
+  disk(0,0,112,'#d97a0b');
+  for(let i=0;i<42;i++)disk(99*Math.cos(i*Math.PI/21),99*Math.sin(i*Math.PI/21),7,'#ffb32c');
+  disk(0,0,92,'#ffd64c');
+  const g=ctx.createRadialGradient(-20,-32,0,-20,-32,133);
+  ['#ffdb55','#fa9d13','#e67802','#ba4c00'].forEach((c,i)=>g.addColorStop([0,.36,.65,1][i],c));
+  disk(0,0,86,g);ctx.fillStyle='#ffe168';ctx.shadowColor='#a45000';ctx.shadowBlur=3;ctx.shadowOffsetY=2;
+  star(0,0,42);for(const x of [-27,0,27])star(x,58,19);
+  ctx.restore();
+}
+function block(text,x,y,w,h,size,spacing,color){
+  if(!text)return;
+  let rows,step;
+  do{
+    ctx.font='400 '+size+'px '+sans;
+    step=size*spacing;rows=[];
+    for(const part of text.split('\n')){
+      let line='';
+      for(const word of part.split(/(\s+)/)){
+        if(line&&ctx.measureText(line+word).width>w){rows.push(line.trim());line=''}
+        if(!line&&!word.trim())continue;
+        for(const ch of word){
+          if(line&&ctx.measureText(line+ch).width>w){rows.push(line);line=''}
+          line+=ch;
+        }
+      }
+      rows.push(line.trim());
+    }
+    if(rows.length*step<=h||size<=8)break;
+    size-=2;
+  }while(true);
+  step=Math.min(step,h/rows.length);
+  ctx.fillStyle=color;
+  rows.forEach((line,i)=>ctx.fillText(line,x,y+(i-(rows.length-1)/2)*step,w));
+}
+function update(){
+  const title=$('award').value.trim()||'상';
+  const message=[$('student').value.trim(),$('message').value.trim()].filter(Boolean).join('\n');
+  const to=$('to').value.trim();
+  const date=today.getFullYear()+'년   '+(today.getMonth()+1)+'월   '+today.getDate()+'일';
+  sheet.setAttribute('aria-label',[title,message,date,to].join(' '));
+  ctx.fillStyle='#fffefa';ctx.fillRect(0,0,1240,1754);
+  ctx.strokeStyle='#e7b735';
+  for(const [inset,width,r] of [[58,10,46],[82,4,26]]){
+    ctx.lineWidth=width;ctx.beginPath();ctx.roundRect(inset,inset,1240-2*inset,1754-2*inset,r);ctx.stroke();
+  }
+  ctx.fillStyle='#f9c900';
+  [130,148,184,148,130].forEach((s,i)=>star(620+(i-2)*174,[242,220,204,220,242][i],s));
+  ctx.textAlign='center';ctx.textBaseline='middle';
+  block(title,620,494,966,308,132,1.24,'#302c29');
+  block(message,620,976,932,628,46,1.82,'#302c29');
+  medal();
+  block(date,780,1400,640,86,46,1.25,'#302c29');
+  block(to,780,1530,646,136,38,1.34,'#51493e');
+}
+if(document.fonts){
+  document.fonts.load('400 46px '+sans,'나에게 주는 상 0123456789년월일').then(update,update);
+  document.fonts.addEventListener('loadingdone',update);
+}
+$('save').addEventListener('click',()=>{
+  const link=document.createElement('a');
+  link.download='나에게_주는_상.png';
+  link.href=sheet.toDataURL('image/png');
+  document.body.appendChild(link);link.click();link.remove();
+});
+$('reset').addEventListener('click',()=>{fields.forEach(id=>$(id).value='');$('memory').selectedIndex=0;$('thanks').selectedIndex=0;delete inserted.memory;delete inserted.thanks;update()});update();
+</script></body></html>
